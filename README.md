@@ -1,13 +1,23 @@
 # Skill Learning — Agent Reach Workspace
 
-A hands-on learning repository and local workspace for **Agent Reach**, a read-only multi-platform CLI that gives AI agents structured JSON access to web pages, YouTube transcripts, GitHub, Bilibili, V2EX, and social/content channels.
+> **In simple words:** Normally, an AI agent can't open or read many websites on its own—like YouTube transcripts, Bilibili videos, Instagram/social posts, Reddit threads, or certain web pages. **This repo teaches your AI agent how to read them for you**, just by talking to it in plain text.
+
+---
+
+## What It Does (Plain & Simple)
+
+- **Talk to your AI in plain language**: Instead of copying and pasting links or transcripts yourself, you can just ask your AI agent things like *"Summarize this YouTube video"* or *"Search Bilibili for LLM tutorials"* and it fetches the content for you.
+- **Read-only & safe**: It only **reads** public info or content you ask for—it never posts, comments, likes, or sends messages on your behalf.
+- **Includes step-by-step notes**: Comes with personal learning notes ([`Agent-Reach-学习笔记.md`](./Agent-Reach-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md)) and a practical usage guide ([`Agent-Reach-使用教程.md`](./Agent-Reach-%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.md)), alongside the [`Agent-Reach-main/`](./Agent-Reach-main/) source code.
+- **What it's NOT for**: It's a **web & content reader** for AI agents (text, links, subtitles, search)—not a file converter or 3D/CAD/STL tool.
+
+---
 
 ## Key Features
 
 - **Unified Read-Only CLI**: Single grammar (`agent-reach <channel> <action> [args]` and `agent-reach read <url>`) returning consistent one-line JSON responses.
 - **Resilient Backend Fallbacks**: Automatically routes requests across primary and fallback backends (e.g., `github-api`, `yt-dlp`, `v2ex-api`, Jina Reader, Exa).
-- **Privacy & Safety by Design**: Strictly read-only (no posting, commenting, liking, or DMs); credentials and session cookies stay local via `.env` and are excluded from version control.
-- **Study & Reference Guides**: Includes practical usage recipes ([`Agent-Reach-使用教程.md`](./Agent-Reach-使用教程.md)) and architecture/error-handling notes ([`Agent-Reach-学习笔记.md`](./Agent-Reach-学习笔记.md)).
+- **Privacy & Safety by Design**: Credentials and session cookies stay local via `.env` and are excluded from version control.
 - **Full Source & Test Suite**: Contains [`Agent-Reach-main/`](./Agent-Reach-main/) with channel implementations, runtime helpers, and `pytest` coverage.
 
 ## Tech Stack
