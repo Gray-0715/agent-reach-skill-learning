@@ -1,0 +1,44 @@
+# Secrets & environment files
+.env
+*.env
+.env.*
+!.env.example
+*.key
+*.pem
+*cookies*.txt
+reel-reader/www.instagram.com_cookies.txt
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Archives & temp/build folders
+*.zip
+*.tar.gz
+tmp/
+temp/
+.DS_Store
+Thumbs.db
